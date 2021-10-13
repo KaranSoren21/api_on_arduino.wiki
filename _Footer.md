@@ -1,1 +1,0 @@
-command for setting virtual port COM4
