@@ -6,3 +6,4 @@
 ![com3](https://github.com/KaranSoren21/api_on_arduino/blob/main/Documentation/COM3_.jpg)
 
 ## <h1>Command for setting virtual port COM4</h1>
+![com4](https://github.com/KaranSoren21/api_on_arduino/blob/main/Documentation/com4_.jpg)
